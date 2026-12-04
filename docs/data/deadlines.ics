@@ -84,6 +84,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:94965b4cafff289adabe@medradar
+DTSTAMP:20261204T131806Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:마감 (추정) · [~2026. 12. 11.] 한국고등교육재단 문
+ 우림 제6기 장학생 선발 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32242
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32242
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2d87f539f0268bba100c@medradar
 DTSTAMP:20261119T113507Z
 DTSTART;VALUE=DATE:20261218
