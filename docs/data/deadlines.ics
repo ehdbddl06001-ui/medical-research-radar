@@ -75,6 +75,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:c57e7eb894caec473e7a@medradar
+DTSTAMP:20261208T195644Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:마감 (추정) · DB김준기문화재단 x IDH 「제 4차 북
+ 한배경 대학생 어학교육지원사업」 장학생 선발
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32244
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32244
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2d87f539f0268bba100c@medradar
 DTSTAMP:20261119T113507Z
 DTSTART;VALUE=DATE:20261218
@@ -150,6 +163,19 @@ DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
  ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32125
 URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
  R_000000000001&nttId=32125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e35a51f5ca589f995374@medradar
+DTSTAMP:20261208T195644Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:마감 (추정) · 2027학년도 1학기 대학원과정 강의
+ 연구지원 장학금 신청 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32248
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32248
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
