@@ -74,6 +74,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:332005953c5dd9c457aa@medradar
+DTSTAMP:20261211T031340Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:마감 (추정) · 2027학년도 허지영장학재단 암연구 
+ 장학생 추천 의뢰(대학원생)
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32266
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32266
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:e564baca8e39f4e54bb9@medradar
 DTSTAMP:20261210T120304Z
 DTSTART;VALUE=DATE:20261220
@@ -158,6 +171,17 @@ DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
  ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32125
 URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
  R_000000000001&nttId=32125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d4b40c6c43f80eb1fe@medradar
+DTSTAMP:20261211T031340Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:마감 · AI in Finance: Investing & Financial Decisions
+DESCRIPTION:Devpost 헬스 해커톤\nhttps://ai-in-finance-investing.dev
+ post.com/
+URL:https://ai-in-finance-investing.devpost.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
