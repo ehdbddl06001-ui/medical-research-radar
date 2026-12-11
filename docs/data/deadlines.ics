@@ -97,6 +97,19 @@ URL:https://prisma24.grand-challenge.org/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:799206cf3482bd5e7c83@medradar
+DTSTAMP:20261211T181558Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:마감 (추정) · 2026학년도 겨울방학 외국인 글쓰기
+ 지도 프로그램 운영 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32277
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32277
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5d44a2b1afce5ad8e9e0@medradar
 DTSTAMP:20261109T182633Z
 DTSTART;VALUE=DATE:20261230
