@@ -8,45 +8,6 @@ X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:0c878cedbcb647bfcc86@medradar
-DTSTAMP:20261123T214412Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:마감 · 2027학년도 1학기 학부생 교내장학금 신청 
- 안내(교외장학금 수혜 희망자 필수)(~12/11 18시)
-DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
- ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32127
-URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
- R_000000000001&nttId=32127
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:677b304a8297f195c040@medradar
-DTSTAMP:20261123T214412Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:마감 (추정) · 2027학년도 1학기 대학원생 교내장
- 학금 신청 안내
-DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
- ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32133
-URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
- R_000000000001&nttId=32133
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:94965b4cafff289adabe@medradar
-DTSTAMP:20261204T131806Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:마감 (추정) · [~2026. 12. 11.] 한국고등교육재단 문
- 우림 제6기 장학생 선발 안내
-DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
- ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32242
-URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
- R_000000000001&nttId=32242
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c57e7eb894caec473e7a@medradar
 DTSTAMP:20261208T195644Z
 DTSTART;VALUE=DATE:20261215
