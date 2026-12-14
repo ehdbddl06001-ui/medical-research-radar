@@ -185,6 +185,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:1c06068f8700197dff0c@medradar
+DTSTAMP:20261215T041827Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:마감 (추정) · 2027년 제40기 용운장학재단 장학생 
+ 선발 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32285
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32285
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c1823de909c3dce67a24@medradar
 DTSTAMP:20261201T144820Z
 DTSTART;VALUE=DATE:20270205
