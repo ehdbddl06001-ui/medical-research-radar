@@ -58,6 +58,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:7129cfb67723a44cb05c@medradar
+DTSTAMP:20261217T185221Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:마감 (추정) · 2027학년도 1학기 포스코유학장학사
+ 업 신규 선발 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32297
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32297
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5d44a2b1afce5ad8e9e0@medradar
 DTSTAMP:20261109T182633Z
 DTSTART;VALUE=DATE:20261230
