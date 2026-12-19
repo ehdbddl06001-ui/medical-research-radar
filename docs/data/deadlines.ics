@@ -108,6 +108,18 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e466c74fcb1001c03fc7@medradar
+DTSTAMP:20261219T181505Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:마감 · CodeTheCure Winter Hackathon: Advancing the Future of O
+ ncology
+DESCRIPTION:Devpost 헬스 해커톤\nhttps://codethecure-winter-hackatho
+ n.devpost.com/
+URL:https://codethecure-winter-hackathon.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a32425b5dd5d40db8590@medradar
 DTSTAMP:20261120T204101Z
 DTSTART;VALUE=DATE:20270107
