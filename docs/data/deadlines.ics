@@ -84,6 +84,19 @@ URL:https://codethecure-winter-hackathon.devpost.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:3c581d5407eba44c9978@medradar
+DTSTAMP:20261222T191517Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:마감 (추정) · 2027년도 조준장학재단 장학생 모집
+  안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32319
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32319
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a32425b5dd5d40db8590@medradar
 DTSTAMP:20261120T204101Z
 DTSTART;VALUE=DATE:20270107
@@ -94,6 +107,19 @@ DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
  ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32125
 URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
  R_000000000001&nttId=32125
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd04eb2159c93d6ea1b@medradar
+DTSTAMP:20261222T191517Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:마감 (추정) · 2027년 DB김준기문화재단 드림리더 
+ 장학생 모집 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32321
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32321
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
