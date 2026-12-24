@@ -59,6 +59,23 @@ URL:https://hackthecure.devpost.com/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:e6c3fac204214ec0e08a@medradar
+DTSTAMP:20261224T192450Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:마감 · 대전보건대학교\, HiT자율전공학부 중심 
+ 보건 융합인재 양성 2027학년도 정시모집 1월 4일부터 20
+ 일까지
+DESCRIPTION:뉴스·AI해커톤\nhttps://news.google.com/rss/articles/CBM
+ ic0FVX3lxTFBHSXNaRUh0cDVJdjJpSzBSNVUzTmlGRURITFJWcnVPbndZTGhIb0pDOFI4akV
+ ocnR6OXl4T3VsR1B4ZjI3TWpWdm02RnpBQ05QeUJUZ3QyX25Xdks0eUNHQm1FUTZNRldLZS1
+ Yc01fU1ZFeVk?oc=5
+URL:https://news.google.com/rss/articles/CBMic0FVX3lxTFBHSXNaRUh0cDVJdjJp
+ SzBSNVUzTmlGRURITFJWcnVPbndZTGhIb0pDOFI4akVocnR6OXl4T3VsR1B4ZjI3TWpWdm02
+ RnpBQ05QeUJUZ3QyX25Xdks0eUNHQm1FUTZNRldLZS1Yc01fU1ZFeVk?oc=5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9d6c65449726954fdaf8@medradar
 DTSTAMP:20261210T120304Z
 DTSTART;VALUE=DATE:20270104
@@ -170,6 +187,20 @@ DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
  ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32287
 URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
  R_000000000001&nttId=32287
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d8c16dbe885c9e565255@medradar
+DTSTAMP:20261224T192450Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:마감 · 한국전력기술(주) 인재개발원에서 "Power En
+ gineering School(PES) Winter Camp(35기)" 안내(신청기한: ~2027.1.1
+ 5.(금) 18:00까지)
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32327
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32327
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
