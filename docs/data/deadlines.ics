@@ -217,6 +217,19 @@ URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f01756b1224484fdf213@medradar
+DTSTAMP:20261229T160915Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:마감 (추정) · 2027학년도 1학기 대학원 선한인재
+ 장학금 신청 안내
+DESCRIPTION:서울대 의대\nhttps://medicine.snu.ac.kr/fnt/nac/selectNo
+ ticeDetail.do?bbsId=BBSMSTR_000000000001&nttId=32339
+URL:https://medicine.snu.ac.kr/fnt/nac/selectNoticeDetail.do?bbsId=BBSMST
+ R_000000000001&nttId=32339
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:c1823de909c3dce67a24@medradar
 DTSTAMP:20261201T144820Z
 DTSTART;VALUE=DATE:20270205
